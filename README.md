@@ -13,3 +13,5 @@ Abre index.html en el navegador.
 - A: Beltran 
 - B: Arturo
 - C: DiegoT
+
+Sprint 2:revisón del nombre comercial
